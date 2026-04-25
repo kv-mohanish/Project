@@ -1,0 +1,32 @@
+Complexity Analysis
+===================
+
+1. Bubble Sort
+Best Case: O(n)
+When the employees are already sorted, the optimized bubble sort stops after one pass.
+Worst Case: O(n^2)
+When employees are in reverse order, nested loops compare and swap many pairs.
+
+2. Selection Sort
+Best Case: O(n^2)
+Selection sort still scans the remaining array to find the highest salary for every position.
+Worst Case: O(n^2)
+The same nested scanning happens even when the array is unsorted or reverse sorted.
+
+3. Quick Sort
+Best Case: O(n log n)
+This happens when the pivot divides the employee list into nearly equal parts.
+Worst Case: O(n^2)
+This happens when the pivot repeatedly creates very unbalanced partitions.
+
+4. Find Nth Highest Salary
+Best Case: O(n log n)
+The program copies employees and uses quick sort before selecting the nth salary.
+Worst Case: O(n^2)
+Quick sort can degrade to quadratic time with poor pivot partitions.
+
+5. Find Duplicates
+Best Case: O(n^2)
+The current implementation uses nested loops to compare employee names without LINQ or hash collections.
+Worst Case: O(n^2)
+In the worst case, each name is compared with many other names to find duplicates.
