@@ -19,6 +19,11 @@ public class EmployeeService
 
         Console.Write("Enter employee id: ");
         int id = ReadInt();
+        if (id <= 0 || employees.Take(employeeCount).Any(employee => employee.Id == id))
+        {
+            Console.WriteLine("Employee ID must be positive and unique.");
+            return;
+        }
 
         Console.Write("Enter employee name: ");
         string name = ReadRequiredText();

@@ -25,3 +25,8 @@ Username is case insensitive. Password is case sensitive.
 - `Services/EmployeeService.cs` - employee operations
 - `Services/SortingService.cs` - bubble, selection, and quick sort
 - `ComplexityAnalysis.txt` - required complexity explanation
+
+## Validation
+Requires the .NET 8 SDK. Run `dotnet build` and `bash tests/smoke.sh` on Linux/macOS or Git Bash. The smoke test logs in, adds a test employee, rejects a duplicate ID, lists records, calculates bonuses, and exits.
+
+This assignment is an in-memory demonstration. Login credentials are demo-only, not production authentication; never enter real employee information.
