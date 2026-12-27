@@ -75,13 +75,12 @@ public class Program
 
     private static int ReadMenuChoice()
     {
-        int choice;
-
-        while (!int.TryParse(Console.ReadLine(), out choice))
+        while (true)
         {
+            string? input = Console.ReadLine();
+            if (input is null) return 8;
+            if (int.TryParse(input, out int choice)) return choice;
             Console.Write("Enter a valid menu choice: ");
         }
-
-        return choice;
     }
 }
